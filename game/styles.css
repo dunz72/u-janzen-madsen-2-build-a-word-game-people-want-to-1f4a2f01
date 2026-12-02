@@ -1,0 +1,29 @@
+/* styles.css — the page around the WORD RAIN canvas: dark frame, centred playfield. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c2237; }
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #d7ecff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage {
+  width: min(1280px, 100vw);
+  padding: 12px;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+.below {
+  margin: 10px 4px 0;
+  font-size: 15px;
+  color: #9fc6e8;
+  text-align: center;
+}
